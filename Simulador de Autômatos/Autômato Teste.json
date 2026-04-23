@@ -1,0 +1,97 @@
+{
+  "name": "Autômato Teste",
+  "next_state_id": 6,
+  "next_transition_id": 11,
+  "states": [
+    {
+      "id": 2,
+      "name": "q1",
+      "x": 149,
+      "y": 169,
+      "initial": true,
+      "final": true
+    },
+    {
+      "id": 3,
+      "name": "q2",
+      "x": 410,
+      "y": 170,
+      "initial": false,
+      "final": true
+    },
+    {
+      "id": 4,
+      "name": "q3",
+      "x": 621,
+      "y": 169,
+      "initial": false,
+      "final": true
+    },
+    {
+      "id": 5,
+      "name": "q4",
+      "x": 852,
+      "y": 170,
+      "initial": false,
+      "final": true
+    }
+  ],
+  "transitions": [
+    {
+      "id": 4,
+      "source": 2,
+      "target": 3,
+      "labels": [
+        "1"
+      ]
+    },
+    {
+      "id": 5,
+      "source": 2,
+      "target": 2,
+      "labels": [
+        "0"
+      ]
+    },
+    {
+      "id": 6,
+      "source": 3,
+      "target": 3,
+      "labels": [
+        "0"
+      ]
+    },
+    {
+      "id": 7,
+      "source": 3,
+      "target": 4,
+      "labels": [
+        "1"
+      ]
+    },
+    {
+      "id": 8,
+      "source": 4,
+      "target": 5,
+      "labels": [
+        "1"
+      ]
+    },
+    {
+      "id": 9,
+      "source": 4,
+      "target": 4,
+      "labels": [
+        "0"
+      ]
+    },
+    {
+      "id": 10,
+      "source": 5,
+      "target": 5,
+      "labels": [
+        "0"
+      ]
+    }
+  ]
+}
